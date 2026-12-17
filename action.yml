@@ -39,7 +39,7 @@ runs:
       shell: sh
 
     - name: Setup TFLint
-      uses: terraform-linters/setup-tflint@v6
+      uses: terraform-linters/setup-tflint@6ffdbaa3be476b3431f7275c26966ef32ff60337 # v6.3.2
       with:
         tflint_version: v${{ inputs.tflint-version }}
 
