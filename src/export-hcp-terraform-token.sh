@@ -1,6 +1,6 @@
 #!/bin/sh
 
-# export_hcp_terraform_token
+# export-hcp-terraform-token
 #
 # Export the HCP Terraform token used to authenticate with the organization
 # to GITHUB_ENV.
