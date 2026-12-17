@@ -45,7 +45,7 @@ runs:
 
     - name: Export HCP Terraform Token
       if: inputs.hcp-terraform-api-token
-      run: ${{ github.action_path }}/src/export_hcp_terraform_token.sh
+      run: ${{ github.action_path }}/src/export-hcp-terraform-token.sh
       shell: sh
       env:
         HCP_TERRAFORM_HOSTNAME: ${{ inputs.hcp-terraform-hostname }}
